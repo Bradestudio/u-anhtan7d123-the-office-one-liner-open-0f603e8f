@@ -14,6 +14,14 @@ JOKE = (
 )
 
 
+# The joke is a single sentence pair: setup (a meeting about why we
+# have too many meetings) + punchline (it ran over, so a follow-up
+# was scheduled). The irony lands because the meeting itself proves
+# the complaint it was called to solve.
+# Length: 109 characters including spaces and the final period.
+# Output is exactly JOKE -- no title, no trailing newline, no extra
+# formatting -- so the file content matches the submitted entry
+# character for character.
 def main() -> None:
     os.makedirs("/output", exist_ok=True)
     with open("/output/entry.txt", "w", encoding="utf-8") as f:
